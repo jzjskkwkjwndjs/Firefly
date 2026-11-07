@@ -80,7 +80,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			titleSize: "4.5rem",
 			// 主页横幅副标题
 			subtitle: [
-				"Arch liniux!",
+				"Arch linux!",
 				"Do yourself!",
 				"The harder,The better!",
 				"不做无法实现的梦",
