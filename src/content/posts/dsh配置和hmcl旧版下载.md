@@ -4,7 +4,7 @@ published: 2026-10-31
 description: ''
 image: 'api'
 tags: [linux]
-category: ''
+category: '技术'
 draft: false
 lang: ''
 slug: dsh-pei-zhi-he-hmcl-jiu-ban-xia-zai
