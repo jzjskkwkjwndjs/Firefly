@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "",
 
 	// 公告内容
-	content: "刚建站不久，访问愉快！",
+	content: "do you like",
 
 	// 是否允许用户关闭公告
 	closable: true,
